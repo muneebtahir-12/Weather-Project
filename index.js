@@ -1,4 +1,3 @@
-
 const apiKey = "73dd5c4b5e384b2dacb50454252108"; 
 const searchBtn = document.querySelector("button");
 const input = document.getElementById("location-input");
@@ -12,7 +11,7 @@ searchBtn.addEventListener("click", async () => {
   const city = input.value;
   weatherTitle.textContent = `Weather in ${city}`;
 
-  const response = await fetch(`http://api.weatherapi.com/v1/forecast.json?key=${apiKey}&q=${city}&days=7&aqi=no`);
+  const response = await fetch(`https://api.weatherapi.com/v1/forecast.json?key=${apiKey}&q=${city}&days=7&aqi=no`);
   const data = await response.json();
   if (data.error) {
     weatherInfo.textContent = "City not found";
@@ -30,7 +29,7 @@ searchBtn.addEventListener("click", async () => {
         </div>
       `;
     });
-
+  
     data.forecast.forecastday.forEach((dayData, i) => {
         const dayDiv = weeklyContainer[i];
         const dayName = new Date(dayData.date).toLocaleDateString("en-US", { weekday: "long" });
