@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <nav>
+        <img src="/Images/logo.png" alt="logo">
+        <a href="">WeatherWise</a>
+    </nav>
+    <header>
+        <img src="/Images/city.png" alt="city" id="city-image">
+        <div class="details">
+        <h1>Your Local Weather</h1>
+        <p>Get real-time weather updates and forecasts for your area. Stay informed with accurate and up-to-date information.</p>
+        <div class="input">
+        <div class="icon">
+        <img src="/Images/search.png" alt="search">
+        </div>
+        <input type="text" placeholder="Enter your city" id="location-input">
+        <button>Search</button>
+        </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section1">
+            <h2>Today's Weather</h2>
+            <div class="div2">
+                <img src="Images/image2.png" alt="cloud">
+            <div class="weather-info">
+                <h3>Weather in Metropolis</h3>
+                <span>Partly Cloudy, 22°C</span>
+            </div>
+            </div>
+        </section>
+
+        <section class="section2">
+            <h2>Hourly Forecast</h2>
+            <div class="hours">
+                <div class="hour">
+                    <img src="/Images/hour1.pnd.png" alt="hour1">
+                    <h3>1PM</h3>
+                    <p>24°C</p>
+                </div>
+                <div class="hour">
+                    <img src="Images/hour2.png" alt="hour1">
+                    <h3>2PM</h3>
+                    <p>23°C</p>
+                </div>
+                <div class="hour">
+                    <img src="Images/hour3.png" alt="hour1">
+                    <h3>3PM</h3>
+                    <p>22°C</p>
+                </div>
+                <div class="hour">
+                    <img src="Images/hour4.png" alt="hour1">
+                    <h3>4PM</h3>
+                    <p>25°C</p>
+                </div>
+                <div class="hour">
+                    <img src="Images/hour5.png" alt="hour1">
+                    <h3>5PM</h3>
+                    <p>24°C</p>
+                </div>
+                <div class="hour">
+                    <img src="Images/hour3.png" alt="hour1" id="last-hour">
+                    <h3 id="last-hour">6PM</h3>
+                    <p id="last-hour">23°C</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section3">
+            <h2>7-Day Forecast</h2>
+        <div class="forecast">
+    <div class="heading">
+        <div>Day</div>
+        <div>Condition</div>
+        <div>High</div>
+        <div>Low</div>
+    </div>
+    <div class="monday">
+        <div class="day">Monday</div>
+        <div class="condition">Sunny</div>
+        <div class="high">28°C</div>
+        <div class="low">18°C</div>
+    </div>
+    <div class="tuesday">
+        <div  class="day">Tuesday</div>
+        <div class="condition">Cloudy</div>
+        <div class="high">26°C</div>
+        <div class="low">17°C</div>
+    </div>
+    <div class="wednesday">
+        <div  class="day">Wednesday</div>
+        <div class="condition">Rainy</div>
+        <div class="high">24°C</div>
+        <div class="low">16°C</div>
+    </div>
+    <div class="thursday">
+        <div  class="day">Thursday</div>
+        <div class="condition">Sunny</div>
+        <div class="high">27°C</div>
+        <div class="low">19°C</div>
+    </div>
+    <div class="friday">
+        <div  class="day">Friday</div>
+        <div class="condition">Cloudy</div>
+        <div class="high">25°C</div>
+        <div class="low">18°C</div>
+    </div>
+    <div class="saturday">
+        <div  class="day">Saturday</div>
+        <div class="condition">Rainy</div>
+        <div class="high">23°C</div>
+        <div class="low">17°C</div>
+    </div>
+    <div class="sunday">
+        <div  class="day">Sunday</div>
+        <div class="condition">Partly Cloudy</div>
+        <div class="high">29°C</div>
+        <div class="low">20°C</div>
+    </div>
+</div>
+        </section>
+    </main>
+        
+    <footer>
+            <div class="footer-content">
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#pp">Privacy Policy</a>
+                <a href="#service">Terms of Service</a>
+            </div>
+            <aside>© 2024 WeatherWise. All rights reserved.</aside>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
